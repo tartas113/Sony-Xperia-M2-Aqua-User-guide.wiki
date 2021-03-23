@@ -34,6 +34,23 @@ device on page 116.
 17. Cover for charger/USB cable port
 18. `NFC™ detection area`
 
+![](https://github.com/tartas113/Sony-Xperia-M2-Aqua-User-guide/blob/main/3.PNG)
+**Don’t confuse the micro SIM card slot with the memory card slot.**
+
+### **To insert the micro SIM card**
+If you insert the micro SIM card while the device is powered on, the device restarts
+automatically.
+1. Detach the cover for the micro SIM card slot.
+2. Insert the micro SIM card into the micro SIM card slot.
+3. Re-attach the cover.
+
+### **To insert the memory card**
+1. Remove the memory card slot cover.
+2. With the gold coloured contacts facing down, insert the memory card into the
+memory card slot, then re-attach the memory card slot cover.
+
+
+
 
 
 
