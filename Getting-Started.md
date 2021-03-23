@@ -24,5 +24,16 @@ device on page 116.
 10. Speaker 
 11. `Main microphone`
 
+![](https://github.com/tartas113/Sony-Xperia-M2-Aqua-User-guide/blob/main/2.PNG)
+
+12. `Main camera lens`
+13. Camera light
+14. `Cover for headset jack`
+15. Wi-Fi/GPS/Bluetooth antenna area
+16. `Second microphone`
+17. Cover for charger/USB cable port
+18. `NFC™ detection area`
+
+
 
 
