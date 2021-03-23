@@ -10,3 +10,4 @@ device on page 116.
 1. From your Home screen, tap .
 2. Find and tap Settings > About phone > Android version.
 
+![Overview](https://github.com/tartas113/Sony-Xperia-M2-Aqua-User-guide/blob/main/Overview.PNG)
