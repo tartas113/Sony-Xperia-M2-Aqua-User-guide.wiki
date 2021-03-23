@@ -1,3 +1,4 @@
+# **Getting Started**
 ## **About this User guide**
 
 This is the** Xperia™ M2 Aqua** User guide for the **Android™ 4.4** software version. If
