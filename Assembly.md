@@ -1,5 +1,6 @@
 # Assembly
 ![](https://github.com/tartas113/Sony-Xperia-M2-Aqua-User-guide/blob/main/3.PNG)
+
 **Don’t confuse the micro SIM card slot with the memory card slot.**
 
 ### **To insert the micro SIM card**
