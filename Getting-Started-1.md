@@ -1,2 +1,2 @@
 # Getting Started
-[About the User guide](https://github.com/tartas113/Sony-Xperia-M2-Aqua-User-guide/wiki/About-this-User-guide)
+[About this User guide](https://github.com/tartas113/Sony-Xperia-M2-Aqua-User-guide/wiki/About-this-User-guide)
